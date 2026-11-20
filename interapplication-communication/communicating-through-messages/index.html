@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3466,7 +3466,7 @@
 <h3 id="step-1-check-that-the-target-application-is-installed">Step 1: Check that the target application is installed<a class="headerlink" href="#step-1-check-that-the-target-application-is-installed" title="Permanent link">&para;</a></h3>
 <p>Before you can actually send a message, you must check that the required version of the target application is installed. The function <a href="../bridgetalk-class/#bridgetalkgetspecifier">getSpecifier()</a>, available in the global namespace through the <a href="../bridgetalk-class/">BridgeTalk class</a>, provides this information.</p>
 <p>For example, this code, which will send a message to Adobe Bridge CS5 as part of a script being executed by Photoshop CS5, checks that the required version of Adobe Bridge is installed:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">);</span>
 </span><span id="__span-0-2"><span class="k">if</span><span class="p">(</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-0-3"><span class="w">    </span><span class="c1">// construct and send message</span>
 </span><span id="__span-0-4"><span class="p">}</span>
@@ -3479,11 +3479,11 @@
 </span><span id="__span-1-2"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
 </span><span id="__span-1-3">
 </span><span id="__span-1-4"><span class="c1">// send this msg to the Adobe Bridge CS4 application</span>
-</span><span id="__span-1-5"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">);</span>
+</span><span id="__span-1-5"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">);</span>
 </span><span id="__span-1-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">targetApp</span><span class="p">;</span>
 </span><span id="__span-1-7">
-</span><span id="__span-1-8"><span class="c1">// the script to evaluate is contained in a string in the &quot;body&quot; property</span>
-</span><span id="__span-1-9"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;new Document(&#39;C:\\BridgeScripts&#39;);app.document.target.children.length;&quot;</span>
+</span><span id="__span-1-8"><span class="c1">// the script to evaluate is contained in a string in the "body" property</span>
+</span><span id="__span-1-9"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"new Document('C:\\BridgeScripts');app.document.target.children.length;"</span>
 </span></code></pre></div>
 <h3 id="step-3-specify-how-to-handle-a-response">Step 3: Specify how to handle a response<a class="headerlink" href="#step-3-specify-how-to-handle-a-response" title="Permanent link">&para;</a></h3>
 <p>If you want to handle a response for this message, or use the data that is returned from the script's evaluation, you must set up the response-handling mechanism before you send the message. You do this by defining the <a href="../bridgetalk-message-object/#onresult">onResult()</a> callback in the message object.</p>
@@ -3504,7 +3504,7 @@ bt.onResult = function(returnBtObj) {
 </span><span id="__span-2-5">
 </span><span id="__span-2-6">### Step 4: Send the message
 </span><span id="__span-2-7">
-</span><span id="__span-2-8">To send the message, call the message object&#39;s `send` method. You do not need to specify where to send the message to, since the target application is set in the message itself:
+</span><span id="__span-2-8">To send the message, call the message object's `send` method. You do not need to specify where to send the message to, since the target application is set in the message itself:
 </span><span id="__span-2-9">
 </span><span id="__span-2-10">```javascript
 </span><span id="__span-2-11">bt.send();
@@ -3513,10 +3513,10 @@ bt.onResult = function(returnBtObj) {
 <p>A second optional parameter allows you to specify launch parameters, in case the target application is not currently running, and the messaging framework needs to launch it.</p>
 <p>The complete script looks like this:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><span class="c1">// script to be executed in Photoshop CS4</span>
-</span><span id="__span-3-2"><span class="n">#target</span><span class="w"> </span><span class="s2">&quot;photoshop-11.0&quot;</span>
+</span><span id="__span-3-2"><span class="n">#target</span><span class="w"> </span><span class="s2">"photoshop-11.0"</span>
 </span><span id="__span-3-3">
 </span><span id="__span-3-4"><span class="c1">// check that the target app is installed</span>
-</span><span id="__span-3-5"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">);</span>
+</span><span id="__span-3-5"><span class="kd">var</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">getSpecifier</span><span class="p">(</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">);</span>
 </span><span id="__span-3-6">
 </span><span id="__span-3-7"><span class="k">if</span><span class="p">(</span><span class="w"> </span><span class="nx">targetApp</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-3-8"><span class="w">    </span><span class="c1">// construct a message object</span>
@@ -3525,8 +3525,8 @@ bt.onResult = function(returnBtObj) {
 </span><span id="__span-3-11"><span class="w">    </span><span class="c1">// the message is intended for Adobe Bridge CS4</span>
 </span><span id="__span-3-12"><span class="w">    </span><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">targetApp</span><span class="p">;</span>
 </span><span id="__span-3-13">
-</span><span id="__span-3-14"><span class="w">    </span><span class="c1">// the script to evaluate is contained in a string in the &quot;body&quot; property</span>
-</span><span id="__span-3-15"><span class="w">    </span><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;new Document(&#39;C:\\BridgeScripts&#39;);app.document.target.children.length;&quot;</span>
+</span><span id="__span-3-14"><span class="w">    </span><span class="c1">// the script to evaluate is contained in a string in the "body" property</span>
+</span><span id="__span-3-15"><span class="w">    </span><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"new Document('C:\\BridgeScripts');app.document.target.children.length;"</span>
 </span><span id="__span-3-16">
 </span><span id="__span-3-17"><span class="w">    </span><span class="c1">// define result handler callback</span>
 </span><span id="__span-3-18"><span class="w">    </span><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="nx">returnBtObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3573,10 +3573,10 @@ bt.onResult = function(returnBtObj) {
 <p>This example shows how you might extend the receive handler to process a new type of message:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-6-1"><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">onReceive</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">(</span><span class="nx">message</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-6-2"><span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="nx">message</span><span class="p">.</span><span class="nx">type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-6-3"><span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="s2">&quot;Data&quot;</span><span class="o">:</span>
+</span><span id="__span-6-3"><span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="s2">"Data"</span><span class="o">:</span>
 </span><span id="__span-6-4"><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="nx">processData</span><span class="p">(</span><span class="w"> </span><span class="nx">message</span><span class="w"> </span><span class="p">);</span>
 </span><span id="__span-6-5"><span class="w">            </span><span class="k">break</span><span class="p">;</span>
-</span><span id="__span-6-6"><span class="w">        </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="c1">//&quot;ExtendScript&quot;</span>
+</span><span id="__span-6-6"><span class="w">        </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="c1">//"ExtendScript"</span>
 </span><span id="__span-6-7"><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="nb">eval</span><span class="p">(</span><span class="w"> </span><span class="nx">mesage</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="p">);</span>
 </span><span id="__span-6-8"><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-6-9"><span class="p">}</span>
@@ -3617,8 +3617,8 @@ bt.onResult = function(returnBtObj) {
 <p>In this example, an application script asks Adobe Bridge to find out how many files and folders are in a certain folder, which the evaluation of the script returns. (The default BridgeTalk.onReceive method processes this correctly.)</p>
 <p>The <code>onResult</code> method saves that number in <code>fileCountResult</code>, a script-defined property of the message, for later use:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-7-1"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-7-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">;</span>
-</span><span id="__span-7-3"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;new Document(&#39;C:\\BridgeScripts&#39;);app.document.target.children.length;&quot;</span>
+</span><span id="__span-7-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">;</span>
+</span><span id="__span-7-3"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"new Document('C:\\BridgeScripts');app.document.target.children.length;"</span>
 </span><span id="__span-7-4"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="w"> </span><span class="nx">retObj</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-7-5"><span class="w">    </span><span class="nx">processFileCount</span><span class="p">(</span><span class="nx">retObj</span><span class="p">.</span><span class="nx">body</span><span class="p">);</span>
 </span><span id="__span-7-6"><span class="p">}</span>
@@ -3629,21 +3629,21 @@ bt.onResult = function(returnBtObj) {
 <p>In this example, the onError handler re-throws the error message within the sending application:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-8-1"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
 </span><span id="__span-8-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">onError</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">(</span><span class="nx">btObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-8-3"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="nx">errorCode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">parseInt</span><span class="w"> </span><span class="p">(</span><span class="nx">btObj</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Error-Code&quot;</span><span class="p">]);</span>
+</span><span id="__span-8-3"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="nx">errorCode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">parseInt</span><span class="w"> </span><span class="p">(</span><span class="nx">btObj</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="p">[</span><span class="s2">"Error-Code"</span><span class="p">]);</span>
 </span><span id="__span-8-4"><span class="w">    </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="ne">Error</span><span class="w"> </span><span class="p">(</span><span class="nx">errorCode</span><span class="p">,</span><span class="w"> </span><span class="nx">btObj</span><span class="p">.</span><span class="nx">body</span><span class="p">);</span>
 </span><span id="__span-8-5"><span class="p">}</span>
 </span></code></pre></div>
 <h3 id="example-handling-expected-errors-and-responses">Example: Handling expected errors and responses<a class="headerlink" href="#example-handling-expected-errors-and-responses" title="Permanent link">&para;</a></h3>
 <p>This example creates a message that asks Adobe Bridge to return XMP metadata for a specific file. The <code>onResult</code> method processes the data using a script-defined processFileSize function. Any errors are handled by the <code>onError</code> method. For example, if the file requested is not an existing file, the resulting error is returned to the onError method:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-9-1"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-9-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">;</span>
-</span><span id="__span-9-3"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;var tn = new Thumbnail(&#39;C/MyPhotos/temp.gif&#39;); tn.core.immediate.size;&quot;</span>
+</span><span id="__span-9-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">;</span>
+</span><span id="__span-9-3"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"var tn = new Thumbnail('C/MyPhotos/temp.gif'); tn.core.immediate.size;"</span>
 </span><span id="__span-9-4"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="w"> </span><span class="nx">resultMsg</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-9-5"><span class="w">    </span><span class="nx">processFileSize</span><span class="p">(</span><span class="nx">resultMsg</span><span class="p">.</span><span class="nx">body</span><span class="p">);</span>
 </span><span id="__span-9-6"><span class="p">}</span>
 </span><span id="__span-9-7">
 </span><span id="__span-9-8"><span class="nx">bt</span><span class="p">.</span><span class="nx">onError</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="w"> </span><span class="nx">errorMsg</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-9-9"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="nx">errCode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">parseInt</span><span class="w"> </span><span class="p">(</span><span class="nx">errorMsg</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;Error-Code&quot;</span><span class="p">]);</span>
+</span><span id="__span-9-9"><span class="w">    </span><span class="kd">var</span><span class="w"> </span><span class="nx">errCode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">parseInt</span><span class="w"> </span><span class="p">(</span><span class="nx">errorMsg</span><span class="p">.</span><span class="nx">headers</span><span class="w"> </span><span class="p">[</span><span class="s2">"Error-Code"</span><span class="p">]);</span>
 </span><span id="__span-9-10"><span class="w">    </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="ne">Error</span><span class="w"> </span><span class="p">(</span><span class="nx">errCode</span><span class="p">,</span><span class="w"> </span><span class="nx">errorMsg</span><span class="p">.</span><span class="nx">body</span><span class="p">);</span>
 </span><span id="__span-9-11"><span class="p">}</span>
 </span><span id="__span-9-12">
@@ -3656,19 +3656,19 @@ bt.onResult = function(returnBtObj) {
 </span><span id="__span-10-2"><span class="c1">// in the target application (Adobe Bridge)</span>
 </span><span id="__span-10-3"><span class="nx">BridgeTalk</span><span class="p">.</span><span class="nx">onReceive</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">(</span><span class="nx">message</span><span class="p">){</span>
 </span><span id="__span-10-4"><span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="nx">message</span><span class="p">.</span><span class="nx">type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-10-5"><span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="s2">&quot;iterator&quot;</span><span class="o">:</span>
+</span><span id="__span-10-5"><span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="s2">"iterator"</span><span class="o">:</span>
 </span><span id="__span-10-6"><span class="w">            </span><span class="nx">done</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
 </span><span id="__span-10-7"><span class="w">            </span><span class="nx">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
 </span><span id="__span-10-8"><span class="w">            </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">done</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-10-9"><span class="w">                </span><span class="c1">// the message.body uses &quot;i&quot; to produce different results</span>
+</span><span id="__span-10-9"><span class="w">                </span><span class="c1">// the message.body uses "i" to produce different results</span>
 </span><span id="__span-10-10"><span class="w">                </span><span class="c1">// for each execution of the message.</span>
-</span><span id="__span-10-11"><span class="w">                </span><span class="c1">// when done, the message.body sets &quot;done&quot; to `true`</span>
+</span><span id="__span-10-11"><span class="w">                </span><span class="c1">// when done, the message.body sets "done" to `true`</span>
 </span><span id="__span-10-12"><span class="w">                </span><span class="c1">// so this onReceive method breaks out of the loop.</span>
 </span><span id="__span-10-13"><span class="w">                </span><span class="nx">message</span><span class="p">.</span><span class="nx">sendResult</span><span class="p">(</span><span class="nb">eval</span><span class="p">(</span><span class="nx">message</span><span class="p">.</span><span class="nx">body</span><span class="p">));</span>
 </span><span id="__span-10-14"><span class="w">                </span><span class="nx">i</span><span class="o">++</span><span class="p">;</span>
 </span><span id="__span-10-15"><span class="w">            </span><span class="p">}</span>
 </span><span id="__span-10-16"><span class="w">            </span><span class="k">break</span><span class="p">;</span>
-</span><span id="__span-10-17"><span class="w">        </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="c1">//&quot;ExtendScript&quot;</span>
+</span><span id="__span-10-17"><span class="w">        </span><span class="k">default</span><span class="o">:</span><span class="w"> </span><span class="c1">//"ExtendScript"</span>
 </span><span id="__span-10-18"><span class="w">            </span><span class="k">return</span><span class="w"> </span><span class="nb">eval</span><span class="p">(</span><span class="w"> </span><span class="nx">message</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="p">);</span>
 </span><span id="__span-10-19"><span class="w">    </span><span class="p">}</span>
 </span><span id="__span-10-20"><span class="p">}</span>
@@ -3683,17 +3683,17 @@ bt.onResult = function(returnBtObj) {
 </span><span id="__span-11-3"><span class="kd">var</span><span class="w"> </span><span class="nx">idx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
 </span><span id="__span-11-4"><span class="kd">var</span><span class="w"> </span><span class="nx">resArr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Array</span><span class="p">;</span>
 </span><span id="__span-11-5"><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-11-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge&quot;</span><span class="p">;</span>
-</span><span id="__span-11-7"><span class="nx">bt</span><span class="p">.</span><span class="nx">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;iterator&quot;</span><span class="p">;</span>
-</span><span id="__span-11-8"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;</span>
-</span><span id="__span-11-9"><span class="s2">var fld = new Thumbnail(Folder(&#39;C/Junk&#39;));</span>
+</span><span id="__span-11-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge"</span><span class="p">;</span>
+</span><span id="__span-11-7"><span class="nx">bt</span><span class="p">.</span><span class="nx">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"iterator"</span><span class="p">;</span>
+</span><span id="__span-11-8"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"</span>
+</span><span id="__span-11-9"><span class="s2">var fld = new Thumbnail(Folder('C/Junk'));</span>
 </span><span id="__span-11-10"><span class="s2">if (i == (fld.children.length - 1))</span>
 </span><span id="__span-11-11"><span class="s2">done = true; //no more files, end loop</span>
 </span><span id="__span-11-12"><span class="s2">tn = fld.children[i];</span>
-</span><span id="__span-11-13"><span class="s2">if (tn.spec.constructor.name == &#39;File&#39;)</span>
+</span><span id="__span-11-13"><span class="s2">if (tn.spec.constructor.name == 'File')</span>
 </span><span id="__span-11-14"><span class="s2">md = tn.core.immediate.size;</span>
 </span><span id="__span-11-15"><span class="s2">else md = -1;</span>
-</span><span id="__span-11-16"><span class="s2">&quot;</span><span class="p">;</span>
+</span><span id="__span-11-16"><span class="s2">"</span><span class="p">;</span>
 </span><span id="__span-11-17">
 </span><span id="__span-11-18"><span class="c1">// store intermediate results</span>
 </span><span id="__span-11-19"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="nx">rObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3752,11 +3752,11 @@ bt.onResult = function(returnBtObj) {
 </span><span id="__span-12-3"><span class="kd">var</span><span class="w"> </span><span class="nx">idx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span>
 </span><span id="__span-12-4"><span class="kd">var</span><span class="w"> </span><span class="nx">resArr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Array</span><span class="p">;</span>
 </span><span id="__span-12-5"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-12-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">;</span>
+</span><span id="__span-12-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">;</span>
 </span><span id="__span-12-7">
 </span><span id="__span-12-8"><span class="c1">// the script passed to the target application</span>
-</span><span id="__span-12-9"><span class="c1">// needs to return the array using &quot;toSource&quot;</span>
-</span><span id="__span-12-10"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;var arr = [10, this string, 324]; arr.toSource()&quot;</span><span class="p">;</span>
+</span><span id="__span-12-9"><span class="c1">// needs to return the array using "toSource"</span>
+</span><span id="__span-12-10"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"var arr = [10, this string, 324]; arr.toSource()"</span><span class="p">;</span>
 </span><span id="__span-12-11">
 </span><span id="__span-12-12"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="nx">resObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-12-13"><span class="w">    </span><span class="c1">// use eval to reconstruct the array</span>
@@ -3773,14 +3773,14 @@ bt.onResult = function(returnBtObj) {
 <h4 id="passing-an-object-with-tosource-and-eval">Passing an object with toSource and eval<a class="headerlink" href="#passing-an-object-with-tosource-and-eval" title="Permanent link">&para;</a></h4>
 <p>This technique is the only way to pass objects between applications. For example, this code sends a script that returns an object containing some of the metadata for a specific file and defines an onResult callback that receives the object:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-13-1"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-13-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge-3.0&quot;</span><span class="p">;</span>
+</span><span id="__span-13-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge-3.0"</span><span class="p">;</span>
 </span><span id="__span-13-3">
 </span><span id="__span-13-4"><span class="c1">//the script passed to the target application</span>
-</span><span id="__span-13-5"><span class="c1">// returns the object using &quot;toSource&quot;</span>
-</span><span id="__span-13-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;var tn = new Thumbnail(File(&#39;C:\\Myphotos\\photo1.jpg&#39;));</span>
+</span><span id="__span-13-5"><span class="c1">// returns the object using "toSource"</span>
+</span><span id="__span-13-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"var tn = new Thumbnail(File('C:\\Myphotos\\photo1.jpg'));</span>
 </span><span id="__span-13-7"><span class="s2">var md = {fname:tn.core.immediate.name,</span>
 </span><span id="__span-13-8"><span class="s2">fsize:tn.core.immediate.size};</span>
-</span><span id="__span-13-9"><span class="s2">md.toSource();&quot;</span>
+</span><span id="__span-13-9"><span class="s2">md.toSource();"</span>
 </span><span id="__span-13-10">
 </span><span id="__span-13-11"><span class="c1">//For the result, use eval to reconstruct the object</span>
 </span><span id="__span-13-12"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="nx">resObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3795,13 +3795,13 @@ bt.onResult = function(returnBtObj) {
 <h4 id="passing-a-dom-object">Passing a DOM object<a class="headerlink" href="#passing-a-dom-object" title="Permanent link">&para;</a></h4>
 <p>You can send a script that returns a DOM object, but the resulting object contains only those properties that were accessed within the script. For example, the following script requests the return of the Adobe Bridge DOM Thumbnail object. Only the properties path and uri are accessed by the script, and only those properties are returned:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-14-1"><span class="kd">var</span><span class="w"> </span><span class="nx">bt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">BridgeTalk</span><span class="p">;</span>
-</span><span id="__span-14-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;bridge&quot;</span><span class="p">;</span>
+</span><span id="__span-14-2"><span class="nx">bt</span><span class="p">.</span><span class="nx">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bridge"</span><span class="p">;</span>
 </span><span id="__span-14-3">
 </span><span id="__span-14-4"><span class="c1">//set up the script passed to the target application</span>
-</span><span id="__span-14-5"><span class="c1">// to return the array using &quot;toSource&quot;</span>
-</span><span id="__span-14-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;var tn = new Thumbnail(File(&#39;C:\\Myphotos\\photo1.jpg&#39;));</span>
+</span><span id="__span-14-5"><span class="c1">// to return the array using "toSource"</span>
+</span><span id="__span-14-6"><span class="nx">bt</span><span class="p">.</span><span class="nx">body</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"var tn = new Thumbnail(File('C:\\Myphotos\\photo1.jpg'));</span>
 </span><span id="__span-14-7"><span class="s2">var p = tn.path; var u = tn.uri;</span>
-</span><span id="__span-14-8"><span class="s2">tn.toSource();&quot;</span>
+</span><span id="__span-14-8"><span class="s2">tn.toSource();"</span>
 </span><span id="__span-14-9">
 </span><span id="__span-14-10"><span class="c1">//For the result, use eval to reconstruct the object</span>
 </span><span id="__span-14-11"><span class="nx">bt</span><span class="p">.</span><span class="nx">onResult</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="p">(</span><span class="nx">resObj</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -3863,29 +3863,29 @@ bt.onResult = function(returnBtObj) {
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3901,10 +3901,10 @@ bt.onResult = function(returnBtObj) {
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       

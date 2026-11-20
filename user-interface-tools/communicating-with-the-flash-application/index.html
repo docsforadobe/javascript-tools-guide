@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3099,20 +3099,20 @@
 <p>The ActionScript <code>ExternalInterface</code> class allows you to call an ExtendScript function that has been defined in the <code>FlashPlayer</code> element in the Adobe application script, and run it in the ActionScript environment. You must define the method in your <a href="../types-of-controls/#flashplayer">FlashPlayer</a> element with a matching function name.</p>
 <p>For example, in order for the SWF code to call an ExtendScript function named <code>myExtendScriptFunction</code>, define a function with the name <code>myExtendScriptFunction</code> as a method of your <code>FlashPlayer</code> control object. There are no special requirements for function names, but the function must take and return only data of the supported types.</p>
 <p>You do not need to register the ExtendScript function in the ActionScript environment. Your ActionScript script can simply call the external function using the <code>ExternalInterface.call()</code> method:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="kd">var</span><span class="w"> </span><span class="nx">res</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ExternalInterface</span><span class="p">.</span><span class="nx">call</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;myJavaScriptFunction&quot;</span><span class="w"> </span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="kd">var</span><span class="w"> </span><span class="nx">res</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ExternalInterface</span><span class="p">.</span><span class="nx">call</span><span class="p">(</span><span class="w"> </span><span class="s2">"myJavaScriptFunction"</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>When the Flash Player executes the ExternalInterface call, ScriptUI looks for a function with the same name as a method of the FlashPlayer element, and invokes it with the specified arguments. In the context of the function, the JavaScript this object refers to the <code>FlashPlayer</code> object.</p>
 <hr />
 <h2 id="calling-actionscript-functions-from-a-scriptui-script">Calling ActionScript functions from a ScriptUI script<a class="headerlink" href="#calling-actionscript-functions-from-a-scriptui-script" title="Permanent link">&para;</a></h2>
 <p>From the ExtendScript side, use the <code>FlashPlayer</code> method <a href="../control-objects/#invokeplayerfunction">invokePlayerFunction()</a> to call ActionScript methods that have been defined within the Flash application:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="kd">var</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">flashElement</span><span class="p">.</span><span class="nx">invokePlayerFunction</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;ActionScript_function_name&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="nx">arg1</span><span class="p">,</span><span class="w"> </span><span class="p">...,</span><span class="w"> </span><span class="nx">argN</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="kd">var</span><span class="w"> </span><span class="nx">result</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">flashElement</span><span class="p">.</span><span class="nx">invokePlayerFunction</span><span class="p">(</span><span class="w"> </span><span class="s2">"ActionScript_function_name"</span><span class="p">,</span><span class="w"> </span><span class="p">[</span><span class="w"> </span><span class="nx">arg1</span><span class="p">,</span><span class="w"> </span><span class="p">...,</span><span class="w"> </span><span class="nx">argN</span><span class="w"> </span><span class="p">]</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>You can use the optional arguments to pass data (of supported types) to the ActionScript method.</p>
 <p>Before you can call any ActionScript function from your Adobe application script, your Flash application must register that function with the <code>ExternalInterface</code> object, as a callback from the Flash container. To register a function, use the <code>ExternalInterface.addCallback()</code> method:</p>
 <div class="language-actionscript highlight"><pre><span></span><code><span id="__span-3-1"><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="nx">addCallback</span><span class="p">(</span><span class="nx">methodName</span><span class="o">:</span><span class="nb">String</span><span class="o">,</span><span class="w"> </span><span class="nx">instance</span><span class="o">:</span><span class="nb">Object</span><span class="o">,</span><span class="w"> </span><span class="nx">method</span><span class="o">:</span><span class="nb">Function</span><span class="p">);</span>
 </span></code></pre></div>
 <p>This registers a function defined in your Adobe application script named <code>getActionScriptArray()</code>:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-4-1"><span class="nx">ExternalInterface</span><span class="p">.</span><span class="nx">addCallback</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;getActionScriptArray&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="nx">getActionScriptArray</span><span class="w"> </span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-4-1"><span class="nx">ExternalInterface</span><span class="p">.</span><span class="nx">addCallback</span><span class="p">(</span><span class="w"> </span><span class="s2">"getActionScriptArray"</span><span class="p">,</span><span class="w"> </span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="nx">getActionScriptArray</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <hr />
 <h2 id="flash-examples">Flash Examples<a class="headerlink" href="#flash-examples" title="Permanent link">&para;</a></h2>
@@ -3183,29 +3183,29 @@
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3221,10 +3221,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       

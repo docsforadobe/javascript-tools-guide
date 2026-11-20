@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3202,7 +3202,7 @@
 <p>For parts of your user interface that are displayed on the screen, you may want to localize the displayed text. You can localize any string explicitly, using the <a href="#global-localize-function">Global localize function</a> function, which takes as its argument a localization object containing the localized versions of a string.</p>
 <p>A localization object is a JavaScript object literal whose property names are locale names and whose property values are the localized text strings. The locale name is a standard language code with an optional region identifier. For syntax details, see <a href="#locale-names">Locale names</a>.</p>
 <p>In this example, a msg object contains localized text strings for two locales. This object supplies the text for an alert dialog:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Hello, world&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Hallo Welt&quot;</span><span class="w"> </span><span class="p">};</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Hello, world"</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Hallo Welt"</span><span class="w"> </span><span class="p">};</span>
 </span><span id="__span-0-2"><span class="nx">alert</span><span class="w"> </span><span class="p">(</span><span class="nx">msg</span><span class="p">);</span>
 </span></code></pre></div>
 <p>ExtendScript matches the current locale and platform to one of the object's properties and uses the associated string. On a German system, for example, the property <code>de: "Hallo Welt"</code> is converted to the string <code>"Hallo Welt"</code>.</p>
@@ -3212,8 +3212,8 @@
 <p>You can include variables in the string values of the localization object, in the form <code>%n</code>. The variables are replaced in the returned string with the results of JavaScript expressions, supplied as additional arguments to the <code>localize</code> function. The variable %1 corresponds to the first additional argument, <code>%2</code> to the second, and so on.</p>
 <p>Because the replacement occurs after the localized string is chosen, the variable values are inserted in the correct position. For example:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="nx">today</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Today is %1/%2.&quot;</span><span class="p">,</span>
-</span><span id="__span-1-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Heute ist der %2.%1.&quot;</span>
+</span><span id="__span-1-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Today is %1/%2."</span><span class="p">,</span>
+</span><span id="__span-1-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Heute ist der %2.%1."</span>
 </span><span id="__span-1-4"><span class="p">};</span>
 </span><span id="__span-1-5"><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">();</span>
 </span><span id="__span-1-6"><span class="nx">alert</span><span class="w"> </span><span class="p">(</span><span class="nx">localize</span><span class="w"> </span><span class="p">(</span><span class="nx">today</span><span class="p">,</span><span class="w"> </span><span class="nx">d</span><span class="p">.</span><span class="nx">getMonth</span><span class="p">()</span><span class="o">+</span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">d</span><span class="p">.</span><span class="nx">getDate</span><span class="p">()));</span>
@@ -3221,14 +3221,14 @@
 <hr />
 <h2 id="enabling-automatic-localization">Enabling automatic localization<a class="headerlink" href="#enabling-automatic-localization" title="Permanent link">&para;</a></h2>
 <p>ExtendScript offers an automatic localization feature. When it is enabled, you can specify a localization object directly as the value of any property that takes a localizable string, without using the <code>localize</code> function. For example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Yes&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Ja&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Oui&quot;</span><span class="w"> </span><span class="p">};</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Yes"</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ja"</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">"Oui"</span><span class="w"> </span><span class="p">};</span>
 </span><span id="__span-2-2"><span class="nx">alert</span><span class="w"> </span><span class="p">(</span><span class="nx">msg</span><span class="p">);</span>
 </span></code></pre></div>
 <p>To use automatic translation of localization objects, you must enable localization in your script with this statement:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><span class="nx">$</span><span class="p">.</span><span class="nx">localize</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
 </span></code></pre></div>
 <p>The localize function always performs its translation, regardless of the setting of the <code>$.localize</code> variable; for example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-4-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Yes&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Ja&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Oui&quot;</span><span class="w"> </span><span class="p">};</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-4-1"><span class="nx">msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Yes"</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ja"</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">"Oui"</span><span class="w"> </span><span class="p">};</span>
 </span><span id="__span-4-2"><span class="c1">//Only works if the $.localize=true</span>
 </span><span id="__span-4-3"><span class="nx">alert</span><span class="w"> </span><span class="p">(</span><span class="nx">msg</span><span class="p">);</span>
 </span><span id="__span-4-4"><span class="c1">//Always works, regardless of $.localize value</span>
@@ -3241,16 +3241,16 @@
 <p>The ISO 3166 standard defines a region code, another two-letter identifier, which you can optionally append to the language identifier with an underscore. For example, <code>en_US</code> identifies U.S. English, while <code>en_GB</code> identifies British English.</p>
 <p>This object defines one message for British English, another for all other flavors of English, and another for all flavors of German:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-5-1"><span class="nx">message</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-5-2"><span class="w">    </span><span class="nx">en_GB</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Please select a colour.&quot;</span>
-</span><span id="__span-5-3"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Please select a colour.&quot;</span>
-</span><span id="__span-5-4"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Bitte wählen Sie eine Farbe.&quot;</span>
+</span><span id="__span-5-2"><span class="w">    </span><span class="nx">en_GB</span><span class="o">:</span><span class="w"> </span><span class="s2">"Please select a colour."</span>
+</span><span id="__span-5-3"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Please select a colour."</span>
+</span><span id="__span-5-4"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Bitte wählen Sie eine Farbe."</span>
 </span><span id="__span-5-5"><span class="p">};</span>
 </span></code></pre></div>
 <p>If you need to specify different messages for different platforms, you can append another underline character and the name of the platform, one of <code>Win</code>, <code>Mac</code>, or <code>Unix</code>. For example, this objects defines one message in British English to be displayed on Mac OS, one for all other flavors of English on Mac OS, and one for all other flavors of English on all other platforms:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-6-1"><span class="nx">pressMsg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-6-2"><span class="w">    </span><span class="nx">en_GB_Mac</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Press Cmd-S to select a colour.&quot;</span><span class="p">,</span>
-</span><span id="__span-6-3"><span class="w">    </span><span class="nx">en_Mac</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Press Cmd-S to select a color.&quot;</span><span class="p">,</span>
-</span><span id="__span-6-4"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Press Ctrl-S to select a color.&quot;</span>
+</span><span id="__span-6-2"><span class="w">    </span><span class="nx">en_GB_Mac</span><span class="o">:</span><span class="w"> </span><span class="s2">"Press Cmd-S to select a colour."</span><span class="p">,</span>
+</span><span id="__span-6-3"><span class="w">    </span><span class="nx">en_Mac</span><span class="o">:</span><span class="w"> </span><span class="s2">"Press Cmd-S to select a color."</span><span class="p">,</span>
+</span><span id="__span-6-4"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Press Ctrl-S to select a color."</span>
 </span><span id="__span-6-5"><span class="p">};</span>
 </span></code></pre></div>
 <p>All these identifiers are case sensitive; for example, <code>EN_US</code> is not valid.</p>
@@ -3268,7 +3268,7 @@
 <h2 id="testing-localization">Testing localization<a class="headerlink" href="#testing-localization" title="Permanent link">&para;</a></h2>
 <p>ExtendScript stores the current locale in the variable <code>$.locale</code>. This variable is updated whenever the locale of the hosting application changes.</p>
 <p>To test your localized strings, you can temporarily reset the locale. To restore the original behavior, set the variable to <code>null</code>, <code>false</code>, <code>0</code>, or the empty string. An example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-7-1"><span class="nx">$</span><span class="p">.</span><span class="nx">locale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;ru&quot;</span><span class="p">;</span><span class="w"> </span><span class="c1">// try your Russian messages</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-7-1"><span class="nx">$</span><span class="p">.</span><span class="nx">locale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"ru"</span><span class="p">;</span><span class="w"> </span><span class="c1">// try your Russian messages</span>
 </span><span id="__span-7-2"><span class="nx">$</span><span class="p">.</span><span class="nx">locale</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">null</span><span class="p">;</span><span class="w"> </span><span class="c1">// restore to the locale of the app</span>
 </span></code></pre></div>
 <hr />
@@ -3356,8 +3356,8 @@ For example: <code>w = new Window ("dialog", localize ("$$$/UI/title1=Sample"));
 </table>
 <p>For example:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-8-1"><span class="nx">today</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-8-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Today is %1/%2&quot;</span><span class="p">,</span>
-</span><span id="__span-8-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Heute ist der %2.%1.&quot;</span>
+</span><span id="__span-8-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Today is %1/%2"</span><span class="p">,</span>
+</span><span id="__span-8-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Heute ist der %2.%1."</span>
 </span><span id="__span-8-4"><span class="p">};</span>
 </span><span id="__span-8-5"><span class="nx">d</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">();</span>
 </span><span id="__span-8-6"><span class="nx">alert</span><span class="w"> </span><span class="p">(</span><span class="nx">localize</span><span class="w"> </span><span class="p">(</span><span class="nx">today</span><span class="p">,</span><span class="w"> </span><span class="nx">d</span><span class="p">.</span><span class="nx">getMonth</span><span class="p">()</span><span class="o">+</span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">d</span><span class="p">.</span><span class="nx">getDate</span><span class="p">()));</span>
@@ -3410,29 +3410,29 @@ For example: <code>w = new Window ("dialog", localize ("$$$/UI/title1=Sample"));
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3448,10 +3448,10 @@ For example: <code>w = new Window ("dialog", localize ("$$$/UI/title1=Sample"));
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       

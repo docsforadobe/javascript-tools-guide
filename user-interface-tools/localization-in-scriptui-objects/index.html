@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3059,8 +3059,8 @@
 <p>For portions of your user interface that are displayed on the screen, you may want to localize the displayed text. You can localize the display strings in any ScriptUI object simply and efficiently, using the global <code>localize</code> function. This function takes as its argument a <em>localization object</em> containing the localized versions of a string.</p>
 <p>For complete details of this ExtendScript feature, see <a href="../../extendscript-tools-features/localizing-extendscript-strings/">Localizing ExtendScript strings</a>.</p>
 <p>A localization object is a JavaScript object literal whose property names are locale names, and whose property values are the localized text strings. The locale name is an identifier as specified in the ISO 31 standard. In this example, a <code>btnText</code> object contains localized text strings for several locales. This object supplies the text for a Button to be added to a window <code>win</code>:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="nx">btnText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Yes&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Ja&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Oui&quot;</span><span class="w"> </span><span class="p">};</span>
-</span><span id="__span-0-2"><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;button&quot;</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">localize</span><span class="p">(</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="nx">btnText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Yes"</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ja"</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">"Oui"</span><span class="w"> </span><span class="p">};</span>
+</span><span id="__span-0-2"><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">"button"</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">localize</span><span class="p">(</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>The <code>localize</code> function extracts the proper string for the current locale. It matches the current locale and platform to one of the object's properties and returns the associated string. On a German system, for example, the property <code>de</code> provides the string <code>"Ja"</code>.</p>
 <p>When your script uses localization to provide language-appropriate strings for user-interface elements, it should also take advantage of the Automatic layout feature. The layout manager can determine the best size for each user-interface element based on its localized <code>text</code> value, automatically adjusting the layout of your script-defined dialogs to allow for the varying widths of strings for different languages.</p>
@@ -3069,8 +3069,8 @@
 <p>The localize function allows you to include variables in the string values. Each variable is replaced with the result of evaluating an additional argument.</p>
 <p>For example:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="kd">var</span><span class="w"> </span><span class="nx">today</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-1-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Today is %1/%2.&quot;</span><span class="p">,</span>
-</span><span id="__span-1-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Heute ist der %2.%1.&quot;</span>
+</span><span id="__span-1-2"><span class="w">    </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Today is %1/%2."</span><span class="p">,</span>
+</span><span id="__span-1-3"><span class="w">    </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Heute ist der %2.%1."</span>
 </span><span id="__span-1-4"><span class="p">};</span>
 </span><span id="__span-1-5"><span class="kd">var</span><span class="w"> </span><span class="nx">date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nb">Date</span><span class="p">();</span>
 </span><span id="__span-1-6"><span class="nx">Window</span><span class="p">.</span><span class="nx">alert</span><span class="p">(</span><span class="w"> </span><span class="nx">localize</span><span class="p">(</span><span class="w"> </span><span class="nx">today</span><span class="p">,</span><span class="w"> </span><span class="nx">date</span><span class="p">.</span><span class="nx">getMonth</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="nx">date</span><span class="p">.</span><span class="nx">getDate</span><span class="p">()</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
@@ -3081,15 +3081,15 @@
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="nx">$</span><span class="p">.</span><span class="nx">localization</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span>
 </span></code></pre></div>
 <p>When it is enabled, you can specify a localization object directly as the value of any property that takes a localizable string, without using the <code>localize</code> function. For example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><span class="kd">var</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Yes&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Ja&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Oui&quot;</span><span class="w"> </span><span class="p">};</span>
-</span><span id="__span-3-2"><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;button&quot;</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">);</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><span class="kd">var</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">en</span><span class="o">:</span><span class="w"> </span><span class="s2">"Yes"</span><span class="p">,</span><span class="w"> </span><span class="nx">de</span><span class="o">:</span><span class="w"> </span><span class="s2">"Ja"</span><span class="p">,</span><span class="w"> </span><span class="nx">fr</span><span class="o">:</span><span class="w"> </span><span class="s2">"Oui"</span><span class="w"> </span><span class="p">};</span>
+</span><span id="__span-3-2"><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="w"> </span><span class="s2">"button"</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>The <code>localize</code> function always performs its translation, regardless of the setting of the <code>$.localize</code> variable.</p>
 <p>For example:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-4-1"><span class="c1">// Only works if the $.localize = true</span>
-</span><span id="__span-4-2"><span class="kd">var</span><span class="w"> </span><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;button&quot;</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">);</span>
+</span><span id="__span-4-2"><span class="kd">var</span><span class="w"> </span><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">"button"</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">);</span>
 </span><span id="__span-4-3"><span class="c1">// Always works, regardless of $.localize value</span>
-</span><span id="__span-4-4"><span class="kd">var</span><span class="w"> </span><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">&quot;button&quot;</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">localize</span><span class="p">(</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
+</span><span id="__span-4-4"><span class="kd">var</span><span class="w"> </span><span class="nx">b1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">win</span><span class="p">.</span><span class="nx">add</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="s2">"button"</span><span class="p">,</span><span class="w"> </span><span class="kc">undefined</span><span class="p">,</span><span class="w"> </span><span class="nx">localize</span><span class="p">(</span><span class="w"> </span><span class="nx">btnText</span><span class="w"> </span><span class="p">)</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>If you need to include variables in the localized strings, use the <code>localize</code> function.</p>
 
@@ -3140,29 +3140,29 @@
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3178,10 +3178,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       

@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3036,25 +3036,25 @@
 <h1 id="resource-specifications">Resource specifications<a class="headerlink" href="#resource-specifications" title="Permanent link">&para;</a></h1>
 <p>You can create one or more user-interface elements at a time using a <em>resource</em> specification. This specially formatted string provides a simple and compact means of creating an element, including any container element and its component elements. The resource-specification string is passed as the <code>type</code> parameter to the <code>Window()</code> or <code>add()</code> constructor function.</p>
 <p>The general structure of a resource specification is an element type specification (such as <code>dialog</code>), followed by a set of braces enclosing one or more property definitions.</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">myResource</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;dialog{ control_specs }&quot;</span><span class="p">;</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="kd">var</span><span class="w"> </span><span class="nx">myResource</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"dialog{ control_specs }"</span><span class="p">;</span>
 </span><span id="__span-0-2"><span class="kd">var</span><span class="w"> </span><span class="nx">myDialog</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">Window</span><span class="w"> </span><span class="p">(</span><span class="w"> </span><span class="nx">myResource</span><span class="w"> </span><span class="p">);</span>
 </span></code></pre></div>
 <p>Controls are defined as properties within windows and other containers. For each control, give the class name of the control, followed by the properties of the control enclosed in braces. For example, the following specifies a button:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="nx">testBtn</span><span class="o">:</span><span class="w"> </span><span class="nx">Button</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="s2">&quot;Test&quot;</span><span class="w"> </span><span class="p">}</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="nx">testBtn</span><span class="o">:</span><span class="w"> </span><span class="nx">Button</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="s2">"Test"</span><span class="w"> </span><span class="p">}</span>
 </span></code></pre></div>
 <p>The following resource string specifies a panel that contains grouped <code>StaticText</code> and <code>EditText</code> controls:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="s2">&quot;msgPnl: Panel { orientation:&#39;column&#39;, alignChildren:[&#39;right&#39;, &#39;top&#39;],\</span>
-</span><span id="__span-2-2"><span class="s2">    text: &#39;Messages&#39;, \</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="s2">"msgPnl: Panel { orientation:'column', alignChildren:['right', 'top'],\</span>
+</span><span id="__span-2-2"><span class="s2">    text: 'Messages', \</span>
 </span><span id="__span-2-3"><span class="s2">    title: Group { \</span>
-</span><span id="__span-2-4"><span class="s2">        st: StaticText { text:&#39;Alert box title:&#39; }, \</span>
-</span><span id="__span-2-5"><span class="s2">        et: EditText { text:&#39;Sample Alert&#39;, characters:35 } \</span>
+</span><span id="__span-2-4"><span class="s2">        st: StaticText { text:'Alert box title:' }, \</span>
+</span><span id="__span-2-5"><span class="s2">        et: EditText { text:'Sample Alert', characters:35 } \</span>
 </span><span id="__span-2-6"><span class="s2">    }</span>
 </span><span id="__span-2-7"><span class="s2">    msg: Group { \</span>
-</span><span id="__span-2-8"><span class="s2">        st: StaticText { text:&#39;Alert message:&#39; }, \</span>
+</span><span id="__span-2-8"><span class="s2">        st: StaticText { text:'Alert message:' }, \</span>
 </span><span id="__span-2-9"><span class="s2">        et: EditText { properties:{multiline:true}, \</span>
-</span><span id="__span-2-10"><span class="s2">        text:&#39;&lt;your message here&gt;&#39; \</span>
+</span><span id="__span-2-10"><span class="s2">        text:'&lt;your message here&gt;' \</span>
 </span><span id="__span-2-11"><span class="s2">    } \</span>
-</span><span id="__span-2-12"><span class="s2">}&quot;</span>
+</span><span id="__span-2-12"><span class="s2">}"</span>
 </span></code></pre></div>
 <p>The property with name properties specifies creation <code>properties</code>; see <a href="../scriptui-programming-model/#creation-properties">Creation properties</a>.</p>
 <p>A property value can be specified as <code>null</code>, <code>true</code>, <code>false</code>, a String, a Number, an inline Array, or an Object.</p>
@@ -3093,12 +3093,12 @@
 <p><img alt="Resource Strings Window" src="../_static/04_user-interface-tools_defining-behavior_resource-strings.jpg" /></p>
 <p>The Build button event handler builds a resource string from the collected values, and returns it from the dialog invocation function; the script then saves the resource string to a file. That resource string can later be used to create and display the user-configured alert box.</p>
 <p>The resource specification format can also be used to create a single element or container and its child elements. For instance, if the <code>alertBuilderResource</code> in the example did not contain the panel <code>btnPnlResource</code>, you could define that resource separately, then add it to the dialog as follows:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-6-1"><span class="kd">var</span><span class="w"> </span><span class="nx">btnPnlResource</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">&quot;btnPnl: Panel { orientation:&#39;row&#39;, \</span>
-</span><span id="__span-6-2"><span class="s2">    text: &#39;Build it&#39;, \</span>
-</span><span id="__span-6-3"><span class="s2">    testBtn: Button { text:&#39;Test&#39; }, \</span>
-</span><span id="__span-6-4"><span class="s2">    buildBtn: Button { text:&#39;Build&#39;, properties:{name:&#39;ok&#39;} }, \</span>
-</span><span id="__span-6-5"><span class="s2">    cancelBtn: Button { text:&#39;Cancel&#39;, properties:{name:&#39;cancel&#39;} } \</span>
-</span><span id="__span-6-6"><span class="s2">}&quot;</span><span class="p">;</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-6-1"><span class="kd">var</span><span class="w"> </span><span class="nx">btnPnlResource</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"btnPnl: Panel { orientation:'row', \</span>
+</span><span id="__span-6-2"><span class="s2">    text: 'Build it', \</span>
+</span><span id="__span-6-3"><span class="s2">    testBtn: Button { text:'Test' }, \</span>
+</span><span id="__span-6-4"><span class="s2">    buildBtn: Button { text:'Build', properties:{name:'ok'} }, \</span>
+</span><span id="__span-6-5"><span class="s2">    cancelBtn: Button { text:'Cancel', properties:{name:'cancel'} } \</span>
+</span><span id="__span-6-6"><span class="s2">}"</span><span class="p">;</span>
 </span><span id="__span-6-7">
 </span><span id="__span-6-8"><span class="nx">dlg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="nx">Window</span><span class="p">(</span><span class="w"> </span><span class="nx">alertBuilderResource</span><span class="w"> </span><span class="p">);</span>
 </span><span id="__span-6-9"><span class="nx">dlg</span><span class="p">.</span><span class="nx">btnPnl</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">dlg</span><span class="p">.</span><span class="nx">add</span><span class="p">(</span><span class="w"> </span><span class="nx">btnPnlResource</span><span class="w"> </span><span class="p">);</span>
@@ -3152,29 +3152,29 @@
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3190,10 +3190,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       

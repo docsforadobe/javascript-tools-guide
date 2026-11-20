@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -102,17 +102,17 @@
               </button>
             
             
-  Welcome to the new docsforadobe guide!
+    Welcome to the new docsforadobe guide!
 
-  This is a work in progress.
+    This is a work in progress.
 
-  Please provide all feedback via
-  <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
-    <span class="twemoji">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
-    </span>
-    <strong>the org's discussion forum</strong>
-  </a>.
+    Please provide all feedback via
+    <a ref="me" href="https://github.com/orgs/docsforadobe/discussions">
+        <span class="twemoji">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="M1.75 1h8.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 10.25 10H7.061l-2.574 2.573A1.458 1.458 0 0 1 2 11.543V10h-.25A1.75 1.75 0 0 1 0 8.25v-5.5C0 1.784.784 1 1.75 1M1.5 2.75v5.5c0 .138.112.25.25.25h1a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.75.75 0 0 1 .53-.22h3.5a.25.25 0 0 0 .25-.25v-5.5a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25m13 2a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.458 1.458 0 0 1-2.487 1.03L9.22 12.28a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/></svg>
+        </span>
+        <strong>the org's discussion forum</strong>
+    </a>.
 
           </div>
           
@@ -3146,16 +3146,16 @@
 <h1 id="preprocessor-directives">Preprocessor directives<a class="headerlink" href="#preprocessor-directives" title="Permanent link">&para;</a></h1>
 <p>ExtendScript provides preprocessor directives for including external scripts, naming scripts, specifying a JavaScript engine, and setting certain flags.</p>
 <p>Specify these with either a C-style statement starting with the # character, or a comment followed by @:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="n">#include</span><span class="w"> </span><span class="s2">&quot;file.jsxinc&quot;</span>
-</span><span id="__span-0-2"><span class="c1">//@include &quot;file.jsxinc&quot;</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-0-1"><span class="n">#include</span><span class="w"> </span><span class="s2">"file.jsxinc"</span>
+</span><span id="__span-0-2"><span class="c1">//@include "file.jsxinc"</span>
 </span></code></pre></div>
 <p>When a directive takes one or more arguments, and an argument contains any nonalphanumeric characters, the argument must be enclosed in single or double quotes. This is generally the case with paths and file names, for example, which contain dots and slashes.</p>
 <hr />
 <h2 id="include-file">#include file<a class="headerlink" href="#include-file" title="Permanent link">&para;</a></h2>
 <p>Includes a JavaScript source file from another location. Inserts the contents of the named file into this file at the location of this statement. The <code>file</code> argument is an Adobe portable file specification. See <a href="../../file-system-access/using-file-and-folder-objects/#specifying-paths">Specifying paths</a>.</p>
 <p>As a convention, use the file extension .jsxinc for JavaScript include files. For example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="n">#include</span><span class="w"> </span><span class="s2">&quot;../include/lib.jsxinc&quot;</span>
-</span><span id="__span-1-2"><span class="c1">//@include &quot;../include/file.jsxinc&quot;</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-1-1"><span class="n">#include</span><span class="w"> </span><span class="s2">"../include/lib.jsxinc"</span>
+</span><span id="__span-1-2"><span class="c1">//@include "../include/file.jsxinc"</span>
 </span></code></pre></div>
 <p>To set one or more paths for the #include statement to scan, use the <code>#includepath</code> preprocessor directive.</p>
 <p>If the file to be included cannot be found, ExtendScript throws a run-time error. Included source code is not shown in the debugger, so you cannot set breakpoints in it.</p>
@@ -3164,10 +3164,10 @@
 <p>One or more paths that the <code>#include</code> statement should use to locate the files to be included. The semicolon (;) separates path names.</p>
 <p>If a <code>#include</code> file name starts with a slash (/), it is an absolute path name, and the include paths are ignored. Otherwise, ExtendScript attempts to find the file by prefixing the file with each path set by the <code>#includepath</code> statement.</p>
 <p>For example:</p>
-<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="n">#includepath</span><span class="w"> </span><span class="s2">&quot;include;../include&quot;</span>
-</span><span id="__span-2-2"><span class="n">#include</span><span class="w"> </span><span class="s2">&quot;file.jsxinc&quot;</span>
-</span><span id="__span-2-3"><span class="c1">//@includepath &quot;include;../include&quot;</span>
-</span><span id="__span-2-4"><span class="c1">//@include &quot;file.jsxinc&quot;</span>
+<div class="language-javascript highlight"><pre><span></span><code><span id="__span-2-1"><span class="n">#includepath</span><span class="w"> </span><span class="s2">"include;../include"</span>
+</span><span id="__span-2-2"><span class="n">#include</span><span class="w"> </span><span class="s2">"file.jsxinc"</span>
+</span><span id="__span-2-3"><span class="c1">//@includepath "include;../include"</span>
+</span><span id="__span-2-4"><span class="c1">//@include "file.jsxinc"</span>
 </span></code></pre></div>
 <p>Multiple <code>#includepath</code> statements are allowed; the list of paths changes each time an <code>#includepath</code> statement is executed.</p>
 <p>As a fallback, ExtendScript also uses the contents of the environment variable <code>JSINCLUDE</code> as a list of include paths.</p>
@@ -3183,7 +3183,7 @@
 <h2 id="script-name">#script name<a class="headerlink" href="#script-name" title="Permanent link">&para;</a></h2>
 <p>Names a script. Enclosing quotes are optional, but required for names that include spaces or special characters. For example:</p>
 <div class="language-javascript highlight"><pre><span></span><code><span id="__span-3-1"><span class="n">#script</span><span class="w"> </span><span class="nx">SetupPalette</span>
-</span><span id="__span-3-2"><span class="n">#script</span><span class="w"> </span><span class="s2">&quot;Load image file&quot;</span>
+</span><span id="__span-3-2"><span class="n">#script</span><span class="w"> </span><span class="s2">"Load image file"</span>
 </span></code></pre></div>
 <p>The <code>name</code> value is displayed in the Toolkit Editor tab. An unnamed script is assigned a unique name generated from a number.</p>
 <hr />
@@ -3250,29 +3250,29 @@
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-  
-    <div class="md-copyright__highlight">
-      All content is copyright Adobe Systems Incorporated.
-    </div>
-  
-  
-    Made with
-    <a
-      href="https://squidfunk.github.io/mkdocs-material/"
-      target="_blank" rel="noopener"
-    >
-      Material for MkDocs
-    </a>
-  
+    
+        <div class="md-copyright__highlight">
+            All content is copyright Adobe Systems Incorporated.
+        </div>
+    
+    
+        Made with
+        <a
+        href="https://squidfunk.github.io/mkdocs-material/"
+        target="_blank" rel="noopener"
+        >
+            Material for MkDocs
+        </a>
+    
 </div>
 
 <!-- Print button -->
 <div class="md-copyright">
-  
-  <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
-  </a>
-  
+    
+    <a href="../../print_page/" title="Print Site" class="md-content__button md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 3H6v4h12m1 5a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-3 7H8v-5h8m3-6H5a3 3 0 0 0-3 3v6h4v4h12v-4h4v-6a3 3 0 0 0-3-3"/></svg>
+    </a>
+    
 </div>
       
     </div>
@@ -3288,10 +3288,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["announce.dismiss", "content.action.edit", "content.action.view", "content.code.copy", "search.highlight", "search.suggest", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../js/print-site.js"></script>
       
